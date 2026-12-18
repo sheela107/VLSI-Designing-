@@ -1,37 +1,68 @@
-# Verilog HDL Fundamentals – AND Gate
+# VLSI Designing – Task 2
+## Verilog HDL Design and Simulation
 
-## 1. Aim
-To understand the basics of Verilog HDL by designing and simulating a simple AND gate.
+### 1. Overview
+This repository contains the work completed for Task 2 of the VLSI Internship. It focuses on learning Verilog HDL, implementing digital logic circuits, and verifying their functionality through simulation.
 
-## 2. Tools Used
-- **Platform:** EDA Playground
+### 2. Objectives
+- Understand Verilog HDL fundamentals.
+- Learn RTL design concepts.
+- Implement basic logic gates using Verilog.
+- Design combinational circuits such as Half Adders and Full Adders.
+- Develop and execute testbenches.
+- Perform simulations and analyze waveforms.
+
+### 3. Tools and Technologies
 - **Language:** Verilog HDL
-- **Simulator:** Icarus Verilog 12.0
+- **Simulation Platform:** EDA Playground
+- **Simulator:** Icarus Verilog
+- **Waveform Viewer:** GTKWave / EPWave
+- **Version Control:** GitHub
 
-## 3. Design Description
-An AND gate is a basic digital logic gate. Its output is HIGH (1) only when both inputs are HIGH (1).
+### 4. Project Structure
 
-## 4. Verilog Design
-The AND gate was implemented using the continuous assignment statement `assign`.
+```text
+VLSI-Internship-Task-2/
+│
+├── 01_Verilog_Fundamentals/
+│
+├── 02_Logic_Gates/
+│
+├── 03_Adders/
+│
+├── 04_Testbenches/
+│
+├── 05_Waveforms/
+│
+└── 06_Report/
+```
 
-**Design file:** `and_gate.v`
+### 5. Experiments
 
-## 5. Testbench
-A testbench was created to apply all four possible input combinations and observe the output.
-
-**Testbench file:** `testbench.v`
-
-## 6. Truth Table
-
-| Input A | Input B | Output Y |
+| S.No. | Experiment | Status |
 |---|---|---|
-| 0 | 0 | 0 |
-| 0 | 1 | 0 |
-| 1 | 0 | 0 |
-| 1 | 1 | 1 |
+| 1 | AND Gate | Completed |
+| 2 | OR Gate | Pending |
+| 3 | NOT Gate | Pending |
+| 4 | NAND Gate | Pending |
+| 5 | NOR Gate | Pending |
+| 6 | XOR Gate | Pending |
+| 7 | Half Adder | Pending |
+| 8 | Full Adder | Pending |
 
-## 7. Simulation Result
-The design was simulated using Icarus Verilog on EDA Playground. The simulation completed successfully, and the observed output matched the expected AND gate truth table.
+### 6. Simulation
+All Verilog designs are tested using Icarus Verilog on EDA Playground. Testbenches are used to apply input combinations and verify the corresponding outputs.
 
-## 8. Conclusion
-Successfully designed and simulated an AND gate using Verilog HDL. This experiment introduced basic Verilog module structure, input and output declarations, continuous assignments, and testbench-based verification.
+### 7. Learning Outcomes
+- Understanding basic Verilog syntax and module structure.
+- Implementing digital circuits using HDL.
+- Writing testbenches for functional verification.
+- Understanding simulation results and waveform analysis.
+
+### 8. Conclusion
+This project provides practical experience in Verilog HDL programming, RTL design, digital circuit implementation, and simulation as part of the VLSI Internship.
+
+---
+
+**Internship Task:** Task 2 – Verilog HDL Fundamentals and Digital Circuit Design  
+**Platform:** Maincrafts VLSI Internship
