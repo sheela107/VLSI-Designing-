@@ -39,16 +39,16 @@ VLSI-Internship-Task-2/
 
 ### 5. Experiments
 
-| S.No. | Experiment | Status |
-|---|---|---|
-| 1 | AND Gate | Completed |
-| 2 | OR Gate | Pending |
-| 3 | NOT Gate | Pending |
-| 4 | NAND Gate | Pending |
-| 5 | NOR Gate | Pending |
-| 6 | XOR Gate | Pending |
-| 7 | Half Adder | Pending |
-| 8 | Full Adder | Pending |
+| S.No. | Experiment|
+|---|----------|
+| 1 | AND Gate |
+| 2 | OR Gate  | 
+| 3 | NOT Gate |
+| 4 | NAND Gate|
+| 5 | NOR Gate |
+| 6 | XOR Gate | 
+| 7 | Half Adder |
+| 8 | Full Adder |
 
 ### 6. Simulation
 All Verilog designs are tested using Icarus Verilog on EDA Playground. Testbenches are used to apply input combinations and verify the corresponding outputs.
@@ -63,6 +63,5 @@ All Verilog designs are tested using Icarus Verilog on EDA Playground. Testbench
 This project provides practical experience in Verilog HDL programming, RTL design, digital circuit implementation, and simulation as part of the VLSI Internship.
 
 ---
-
 **Internship Task:** Task 2 – Verilog HDL Fundamentals and Digital Circuit Design  
 **Platform:** Maincrafts VLSI Internship
